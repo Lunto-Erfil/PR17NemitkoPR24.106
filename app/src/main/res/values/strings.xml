@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">PR17NemitkoPR24.106</string>
+    <string name="writeinDB">Записать в БД</string>
+    <string name="readinlog">Прочитать всё в Лог</string>
+    <string name="textName">Имя</string>
+    <string name="Mail">Почта</string>
+    <string name="age">Возраст</string>
+    <string name="weight">Вес</string>
+</resources>
